@@ -1,0 +1,252 @@
+/* 🌐 ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #f5f7fa, #e0f7fa);
+  color: #333;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* 🌈 ===== HEADER ===== */
+.head {
+  background: linear-gradient(120deg,#ffffff, #0d171d3a, #edf1f1d3, #90e0ef,#180a0905);
+  color: #fff;
+  padding: 25px 15px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 1px;
+  background-size: 200% 200%;
+  animation: gradientMove 6s ease-in-out infinite forwards;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: left;
+  }
+  50% {
+    background-position: right;
+  }
+  100% {
+    background-position:left;
+  }
+}
+
+/* 🧾 ===== FORM ===== */
+.form {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.form input {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  min-width: 150px;
+  transition: 0.3s ease;
+}
+
+.form input:focus {
+  border-color: #00b4d8;
+  box-shadow: 0 0 8px rgba(0, 180, 216, 0.3);
+}
+
+/* 📊 ===== MAIN DASHBOARD ===== */
+main {
+  flex: 1;
+  padding: 20px;
+}
+
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* 🧮 Chart Section */
+.chart {
+  width: 100%;
+  max-width: 550px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  animation: showslow 2s forwards;
+}
+@keyframes showslow{
+  0%{
+    opacity: 0;
+  }
+  100%{
+    opacity:1;
+  }
+}
+
+.chart h4 {
+  margin-bottom: 15px;
+  color: #0077b6;
+}
+
+.chart ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.chart ul li {
+  padding: 10px;
+  background: #edf2f4;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+/* 💸 Transfer Section */
+.dash {
+  flex: 1;
+  background-color: rgba(66, 99, 235, 0.15);
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 280px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.dash h5 {
+  color: #2c2c2c;
+  font-weight: 600;
+}
+
+.dash .inputs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dash input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.dash input:focus {
+  border-color: #0077b6;
+}
+
+.transfer-arrow {
+  cursor: pointer;
+  color: #fff;
+  background: #0077b6;
+  padding: 10px;
+  width: 100%;
+  text-align: center;
+  border-radius: 10px;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.transfer-arrow:hover {
+  background: #00b4d8;
+  transform: scale(1.02);
+}
+
+/* 🏦 Loan Section */
+.loan {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background-color: rgba(0, 200, 180, 0.15);
+  border: 1px solid #ccc;
+  padding: 20px;
+  border-radius: 12px;
+  color: #222;
+  min-width: 280px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.loan h5 {
+  color: #004b4b;
+  font-weight: 600;
+}
+
+.loan .inputs2 {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.loan input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.loan input:focus {
+  border-color: #00b4d8;
+}
+
+/* 👥 Receiver Section */
+.recievers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  
+}
+
+.reciever {
+  color: #0b0707;
+  background-color: #f4f1f1;
+  width: 45%;
+  min-width: 220px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+.reciever:hover {
+  transform: translateY(-3px);
+  background-color: #ffffff;
+}
+
+/* 📱 ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  
+}
+
+@media (max-width: 480px) {
+  .head {
+    font-size: 1.1rem;
+    padding: 15px;
+  }
+
+  .form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .dash, .loan, .chart {
+    width: 100%;
+  }
+}
